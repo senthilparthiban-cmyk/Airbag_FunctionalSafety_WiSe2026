@@ -25,7 +25,7 @@ A structured, engineering-focused project for documenting and ensuring the funct
 
 ## Project progress tracking
 
-Project progress tracking will be maintained using the selected project-management platform.
+Project progress tracking will be maintained using Github Project management. Link : https://github.com/users/senthilparthiban-cmyk/projects/1
 
 ## Repository structure
 
@@ -35,3 +35,5 @@ Project progress tracking will be maintained using the selected project-manageme
 - `4. Software/`
 - `5. Quality & Testing/`
 - `6. Documentation With Templates/`
+
+
