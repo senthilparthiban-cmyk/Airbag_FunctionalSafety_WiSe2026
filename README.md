@@ -34,6 +34,6 @@ Project progress tracking will be maintained using Github Project management. Li
 - `3. System & Hardware/`
 - `4. Software/`
 - `5. Quality & Testing/`
-- `6. Documentation With Templates/`
+- `6. Safety Analysis & Calculations/`
 
 
